@@ -6,6 +6,8 @@ const InstagramIcon = () => (
 
 const Arrow = () => <span aria-hidden="true">↗</span>;
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
 export default function Home() {
   return (
     <main>
@@ -41,7 +43,7 @@ export default function Home() {
           <div className="orbit orbit-one" />
           <div className="orbit orbit-two" />
           <div className="blue-glow" />
-          <img src="/chrome-loop.png" alt="" />
+          <img src={`${basePath}/chrome-loop.png`} alt="" />
           <p className="art-note">Your idea,<br /><strong>made real.</strong></p>
         </div>
         <div className="scroll-cue" aria-hidden="true"><span>Scroll to explore</span><i /></div>
@@ -131,7 +133,7 @@ export default function Home() {
       </section>
 
       <section className="final-cta">
-        <img src="/chrome-loop.png" alt="" aria-hidden="true" />
+        <img src={`${basePath}/chrome-loop.png`} alt="" aria-hidden="true" />
         <div className="final-content shell">
           <p className="eyebrow"><span>●</span> Now taking new ideas</p>
           <h2>Ready to bring<br />your idea to <em>life?</em></h2>
