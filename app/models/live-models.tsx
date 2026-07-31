@@ -36,6 +36,7 @@ export function FeaturedModelGrid({ fallback, basePath }: { fallback: PublicMode
   const models = usePublishedModels(fallback);
   const featured = models.filter((model) => "featured" in model && model.featured).slice(0, 6);
   const shown = featured.length ? featured : models.slice(0, 6);
+  if (!shown.length) return <div className="models-empty"><span>Catalog ready</span><h3>Your first useful model will appear here.</h3><p>Add it from Makerix Admin to publish it instantly.</p></div>;
   return <div className="featured-models">{shown.map((model) => (
     <a className="featured-model" href={model.url} target="_blank" rel="noreferrer" key={model.url}>
       <img className="featured-photo" src={imageSrc(model.image, basePath)} alt={`${model.title} by ${model.creator}`} loading="lazy" />
@@ -47,6 +48,7 @@ export function FeaturedModelGrid({ fallback, basePath }: { fallback: PublicMode
 export function ModelLibrary({ fallback, basePath }: { fallback: PublicModel[]; basePath: string }) {
   const models = usePublishedModels(fallback);
   const sources: ModelSource[] = ["MakerWorld", "Printables", "Thingiverse"];
+  if (!models.length) return <section className="library-empty shell"><span>Nothing published yet</span><h2>Start with a model<br />you genuinely find useful.</h2><p>New Firestore entries will appear here automatically.</p></section>;
   return <>{sources.map((source, sourceIndex) => {
     const sourceModels = models.filter((model) => model.source === source);
     return <section className="source-section shell" id={source.toLowerCase()} key={source}>

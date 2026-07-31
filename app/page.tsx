@@ -136,7 +136,7 @@ export default function Home() {
         <FeaturedModelGrid fallback={featuredModels} basePath={basePath} />
         <div className="ideas-action">
           <a className="button button-primary" href={`${basePath}/models/`}>Browse all public-domain models <Arrow /></a>
-          <p>18 useful listings · License checked July 30, 2026</p>
+          <p>Live catalog · Published from Firestore</p>
         </div>
       </section>
 
