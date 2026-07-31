@@ -1,3 +1,6 @@
+import { featuredModels } from "./models/model-data";
+import { FeaturedModelGrid } from "./models/live-models";
+
 const InstagramIcon = () => (
   <span className="instagram-icon" aria-hidden="true">
     <span />
@@ -126,9 +129,14 @@ export default function Home() {
 
       <section className="ideas section shell">
         <p className="section-kicker"><span>04</span> / MAKE IT YOURS</p>
-        <h2>Useful. Personal.<br /><span>Unexpected.</span></h2>
-        <div className="idea-chips" aria-label="Example things we print">
-          <span>Pen holders</span><span>Phone stands</span><span>Flower vases</span><span>Desk organizers</span><span>Replacement parts</span><span>Prototypes</span>
+        <div className="ideas-heading">
+          <h2>Useful. Personal.<br /><span>Unexpected.</span></h2>
+          <p>These designs are published under a CC0 or Public Domain dedication. Pick one, send us the link, and make it yours.</p>
+        </div>
+        <FeaturedModelGrid fallback={featuredModels} basePath={basePath} />
+        <div className="ideas-action">
+          <a className="button button-primary" href={`${basePath}/models/`}>Browse all public-domain models <Arrow /></a>
+          <p>18 useful listings · License checked July 30, 2026</p>
         </div>
       </section>
 

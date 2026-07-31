@@ -1,0 +1,186 @@
+export type ModelSource = "MakerWorld" | "Printables" | "Thingiverse";
+
+export type PublicModel = {
+  title: string;
+  creator: string;
+  source: ModelSource;
+  category: string;
+  url: string;
+  image: string;
+  summary: string;
+  featured?: boolean;
+};
+
+export const publicModels: PublicModel[] = [
+  {
+    title: "IKEA SKÅDIS Double-Shelf Organizer",
+    creator: "it's Erik",
+    source: "MakerWorld",
+    category: "Organization",
+    url: "https://makerworld.com/en/models/1349350-ikea-skadis-double-shelf-organizer",
+    image: "/models/skadis-shelf.webp",
+    summary: "A two-level pegboard shelf that makes better use of compact workshop and desk space.",
+  },
+  {
+    title: "Picture Frame Stand",
+    creator: "user_139377953",
+    source: "MakerWorld",
+    category: "Home",
+    url: "https://makerworld.com/en/models/1081394-picture-frame-stand",
+    image: "/models/picture-frame-stand.webp",
+    summary: "A clean, compact easel that turns an unmounted picture frame into a freestanding display.",
+  },
+  {
+    title: "12-Box Organizer Dividers",
+    creator: "Alextreme",
+    source: "MakerWorld",
+    category: "Organization",
+    url: "https://makerworld.com/en/models/1438693-custom-dividers-werckmann-12-box-organizer-action",
+    image: "/models/organizer-dividers.webp",
+    summary: "Custom dividers for turning a hardware-store organizer into a tidier small-parts system.",
+  },
+  {
+    title: "A1 Mini Purge Bin",
+    creator: "JAV-3D",
+    source: "MakerWorld",
+    category: "Printer Tools",
+    url: "https://makerworld.com/en/models/41411-bambulab-a1mini-purge-bin-poop-box",
+    image: "/models/a1-mini-purge-bin.webp",
+    summary: "A two-part filament catcher that keeps purge waste contained beside a Bambu Lab A1 mini.",
+  },
+  {
+    title: "HyperX Mic Arm Adapter",
+    creator: "VioletNotViolet",
+    source: "MakerWorld",
+    category: "Adapters",
+    url: "https://makerworld.com/en/models/523568-hyperx-mic-adapter-for-flexible-sturdy-phone-arm",
+    image: "/models/hyperx-adapter.webp",
+    summary: "A practical adapter for mounting a HyperX-style microphone to an inexpensive flexible arm.",
+  },
+  {
+    title: "Moai Glasses Holder",
+    creator: "kaschtenwaschtel",
+    source: "MakerWorld",
+    category: "Organization",
+    url: "https://makerworld.com/en/models/1327366-moai-glasses-holder",
+    image: "/models/moai-glasses-holder.webp",
+    summary: "A sculptural bedside stand that gives glasses a consistent, easy-to-find resting place.",
+  },
+  {
+    title: "Airbrush Organizer",
+    creator: "RVOLT.com",
+    source: "MakerWorld",
+    category: "Workshop",
+    url: "https://makerworld.com/en/models/459334-cheep-airbrush-organizer-by-rvolt",
+    image: "/models/airbrush-organizer.webp",
+    summary: "A compact rack for keeping an airbrush, paint bottles, and small accessories together.",
+  },
+  {
+    title: "Stackable Battery Crates",
+    creator: "CAD-Guy",
+    source: "Printables",
+    category: "Organization",
+    url: "https://www.printables.com/model/173788-customizable-stackable-beer-crate-for-all-types-of-batteries",
+    image: "/models/battery-crates.jpg",
+    summary: "Modular miniature crates that organize AA, AAA, 9V, 18650, and other batteries.",
+  },
+  {
+    title: "Dremel LC40 Spacer Puck",
+    creator: "TheNewHobbyist",
+    source: "Printables",
+    category: "Workshop",
+    url: "https://www.printables.com/model/74850-dremel-lc40-laser-cutter-spacer-puck-and-keychain",
+    image: "/models/dremel-spacer.jpg",
+    summary: "A replacement calibration puck with a keychain version that is much harder to misplace.",
+  },
+  {
+    title: "Calibration Panda",
+    creator: "FastOrange",
+    source: "Printables",
+    category: "Printer Tools",
+    url: "https://www.printables.com/model/127634-calibration-panda",
+    image: "/models/calibration-panda.jpg",
+    summary: "A quick 20 × 20 × 30 mm character print for checking basic printer calibration.",
+  },
+  {
+    title: "Infinite Chocolate Bar Puzzle",
+    creator: "kcluchey",
+    source: "Printables",
+    category: "Learning",
+    url: "https://www.printables.com/model/164299-infinite-chocolate-bar-missing-square-puzzle",
+    image: "/models/chocolate-puzzle.png",
+    summary: "A hands-on mathematical illusion that makes a surprising geometry lesson memorable.",
+  },
+  {
+    title: "Animated Stirling Engine",
+    creator: "Atelier de JB",
+    source: "Printables",
+    category: "Learning",
+    url: "https://www.printables.com/model/203218-moteur-stirling-avec-animation",
+    image: "/models/stirling-engine.png",
+    summary: "An educational mechanism model supplied with an animated Fusion 360 project.",
+  },
+  {
+    title: "World Map Template",
+    creator: "Ollie 3D",
+    source: "Printables",
+    category: "Home",
+    url: "https://www.printables.com/model/889691-world-map-template",
+    image: "/models/world-map.png",
+    summary: "A scalable world-map template offered in multiple ready-to-print sizes for wall projects.",
+  },
+  {
+    title: "Outlet Install Template",
+    creator: "Elfl0rd",
+    source: "Thingiverse",
+    category: "Tools",
+    url: "https://www.thingiverse.com/thing:7073030",
+    image: "/models/outlet-template.jpg",
+    summary: "A marking template for quickly positioning holes for multiple electrical outlets.",
+  },
+  {
+    title: "ESP32S Breadboard Cradle",
+    creator: "ssajader",
+    source: "Thingiverse",
+    category: "Electronics",
+    url: "https://www.thingiverse.com/thing:7050645",
+    image: "/models/esp32-cradle.jpg",
+    summary: "A stable split-breadboard holder that leaves room around an ESP32S development board.",
+  },
+  {
+    title: "Headphone Stand",
+    creator: "malu_21",
+    source: "Thingiverse",
+    category: "Desk",
+    url: "https://www.thingiverse.com/thing:7068000",
+    image: "/models/headphone-stand.png",
+    summary: "A simple desktop perch that keeps full-size headphones upright and within reach.",
+  },
+  {
+    title: "Pentagon Geometric Planter",
+    creator: "Minami_Hiyashi",
+    source: "Thingiverse",
+    category: "Home",
+    url: "https://www.thingiverse.com/thing:6022065",
+    image: "/models/geometric-planter.png",
+    summary: "A geometric plant container with a crisp pentagonal silhouette for shelves and desks.",
+  },
+  {
+    title: "Wall Planter",
+    creator: "almaCortez16",
+    source: "Thingiverse",
+    category: "Home",
+    url: "https://www.thingiverse.com/thing:7063015",
+    image: "/models/wall-planter.png",
+    summary: "A hanging planter designed with drainage and a built-in wall-mounting opening.",
+  },
+];
+
+export const featuredModels = [
+  publicModels[0],
+  publicModels[3],
+  publicModels[7],
+  publicModels[9],
+  publicModels[13],
+  publicModels[15],
+];
