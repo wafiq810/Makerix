@@ -46,7 +46,11 @@ export default function Home() {
           <div className="orbit orbit-one" />
           <div className="orbit orbit-two" />
           <div className="blue-glow" />
-          <img src={`${basePath}/chrome-loop.png`} alt="" />
+          <div className="hero-video">
+            <video autoPlay muted loop playsInline preload="metadata">
+              <source src={`${basePath}/printer-hero.m4v`} type="video/mp4" />
+            </video>
+          </div>
           <p className="art-note">Your idea,<br /><strong>made real.</strong></p>
         </div>
         <div className="scroll-cue" aria-hidden="true"><span>Scroll to explore</span><i /></div>

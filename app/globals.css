@@ -43,8 +43,10 @@ h1 em { font-weight: 350; }
 .instagram-icon::after { content: ""; position: absolute; width: 3px; height: 3px; background: currentColor; border-radius: 50%; top: 2px; right: 2px; }
 .instagram-icon span { width: 7px; height: 7px; border: 2px solid currentColor; border-radius: 50%; }
 .hero-art { height: 650px; position: relative; z-index: 2; }
-.hero-art img { position: absolute; width: 770px; max-width: none; top: 105px; left: -85px; filter: drop-shadow(0 35px 70px rgba(0,0,0,.85)); transform: rotate(-6deg); animation: float 7s ease-in-out infinite; }
-@keyframes float { 50% { transform: rotate(-3deg) translateY(-18px); } }
+.hero-video { position: absolute; width: 560px; height: 660px; top: -4px; left: -28px; border-radius: 50%; overflow: hidden; opacity: .92; filter: saturate(.78) contrast(1.08); -webkit-mask-image: radial-gradient(ellipse 47% 49% at 50% 49%, #000 0%, #000 57%, rgba(0,0,0,.92) 66%, rgba(0,0,0,.48) 77%, transparent 94%); mask-image: radial-gradient(ellipse 47% 49% at 50% 49%, #000 0%, #000 57%, rgba(0,0,0,.92) 66%, rgba(0,0,0,.48) 77%, transparent 94%); animation: video-breathe 8s ease-in-out infinite; }
+.hero-video::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at 48% 46%, transparent 35%, rgba(5,6,7,.08) 61%, var(--ink) 92%); pointer-events: none; }
+.hero-video video { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center center; }
+@keyframes video-breathe { 50% { transform: scale(1.025) translateY(-8px); } }
 .orbit { position: absolute; border: 1px solid rgba(86,151,255,.28); border-radius: 50%; left: -10px; top: 62px; width: 570px; height: 570px; }
 .orbit-two { width: 430px; height: 430px; left: 60px; top: 132px; border-color: rgba(255,255,255,.1); }
 .blue-glow { position: absolute; width: 240px; height: 240px; border-radius: 50%; background: var(--electric); filter: blur(90px); top: 250px; left: 170px; opacity: .55; }
@@ -182,8 +184,8 @@ h2 { margin: 0; font-size: clamp(55px, 6vw, 90px); line-height: .92; letter-spac
   h1 { font-size: clamp(60px, 17vw, 90px); }
   .hero-lede { font-size: 16px; }
   .hero-art { height: 370px; margin-top: 10px; }
-  .hero-art img { width: 490px; left: 47%; top: 45px; transform: translateX(-50%) rotate(-6deg); }
-  @keyframes float { 50% { transform: translateX(-50%) rotate(-3deg) translateY(-12px); } }
+  .hero-video { width: 430px; height: 430px; left: 50%; top: -15px; transform: translateX(-50%); }
+  @keyframes video-breathe { 50% { transform: translateX(-50%) scale(1.025) translateY(-6px); } }
   .orbit { width: 340px; height: 340px; left: 50%; transform: translateX(-50%); top: 6px; }
   .orbit-two { width: 250px; height: 250px; top: 52px; }
   .blue-glow { left: 35%; top: 100px; }
@@ -216,7 +218,7 @@ h2 { margin: 0; font-size: clamp(55px, 6vw, 90px); line-height: .92; letter-spac
   h1 { font-size: 56px; }
   .hero-actions { align-items: stretch; flex-direction: column; max-width: 260px; }
   .hero-art { height: 300px; }
-  .hero-art img { width: 410px; }
+  .hero-video { width: 350px; height: 340px; top: -10px; }
   .orbit { width: 290px; height: 290px; }
   .about-grid { gap: 34px; }
   h2 { font-size: 49px; }
@@ -242,5 +244,7 @@ h2 { margin: 0; font-size: clamp(55px, 6vw, 90px); line-height: .92; letter-spac
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .hero-art img { animation: none; }
+  .hero-video { animation: none; }
+  .hero-video video { display: none; }
+  .hero-video { background: radial-gradient(circle at 50% 44%, rgba(54,142,255,.42), rgba(5,6,7,0) 68%); }
 }
